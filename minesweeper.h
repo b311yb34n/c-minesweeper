@@ -2,9 +2,9 @@
 #define MINESWEEPER_H
 
 // This .h file can be changed to any value as the code written is dynamic to adjust according to it.
-#define   HEIGHT      17
-#define   WIDTH       35
-#define   MINES       90
+#define   HEIGHT      15
+#define   WIDTH       20
+#define   MINES       40
 
 #define   HIDDEN       0
 #define   OPEN         1
